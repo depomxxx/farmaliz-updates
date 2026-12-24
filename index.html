@@ -3,42 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Farmaliz Botanik EOS — Canlı Güncelleme Portalı (v11.1.0)</title>
+<title>Farmaliz (BetaPrim) Botanik EOS — Direkt Kurulum &amp; Canlı Güncelleme Portalı (v11.1.1)</title>
 <style>
-  body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:#0f172a; color:#f8fafc; display:flex; min-height:100vh; align-items:center; justify-content:center; padding:24px; }
-  .card { max-width:680px; width:100%; background:#1e293b; border:1px solid #334155; border-radius:20px; padding:32px; box-shadow:0 24px 60px rgba(0,0,0,.45); }
-  .badge { display:inline-block; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,.18); color:#34d399; border:1px solid rgba(16,185,129,.4); font-size:12px; font-weight:800; }
-  h1 { margin:14px 0 6px; font-size:26px; font-weight:900; }
-  p.sub { color:#94a3b8; font-size:13.5px; margin:0 0 20px; }
-  .box { background:#0f172a; border:1px solid #334155; border-radius:12px; padding:16px; margin:14px 0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; background:radial-gradient(circle at 20% 10%, #1e293b 0%, #0f172a 55%, #020617 100%); color:#f8fafc; min-height:100vh; padding:28px 16px; }
+  .wrap { max-width:960px; margin:0 auto; }
+  .card { background:rgba(30,41,59,.88); border:1px solid rgba(148,163,184,.25); border-radius:24px; padding:32px; box-shadow:0 28px 70px rgba(0,0,0,.5); }
+  .top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; border-bottom:1px solid rgba(148,163,184,.18); padding-bottom:18px; }
+  .badge { display:inline-block; padding:5px 13px; border-radius:999px; background:rgba(16,185,129,.18); color:#34d399; border:1px solid rgba(16,185,129,.42); font-size:12px; font-weight:800; }
+  h1 { margin:14px 0 6px; font-size:30px; font-weight:900; letter-spacing:-.02em; }
+  p.sub { color:#cbd5e1; font-size:14.5px; line-height:1.55; margin:0 0 22px; }
+  .dl-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:14px; margin:20px 0; }
+  .dl-btn { display:block; text-decoration:none; padding:18px 20px; border-radius:16px; transition:transform .12s ease, filter .12s ease; }
+  .dl-btn:hover { transform:translateY(-2px); filter:brightness(1.07); }
+  .dl-primary { background:linear-gradient(135deg,#059669 0%,#0d9488 100%); color:#fff; border:1px solid rgba(110,231,183,.5); box-shadow:0 12px 30px rgba(5,150,105,.35); }
+  .dl-zip { background:linear-gradient(135deg,#1d4ed8 0%,#0284c7 100%); color:#fff; border:1px solid rgba(125,211,252,.45); box-shadow:0 12px 30px rgba(2,132,199,.32); }
+  .dl-title { font-size:16px; font-weight:900; margin-bottom:5px; }
+  .dl-sub { font-size:12px; opacity:.9; line-height:1.4; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:12px; margin:20px 0; }
+  .step { background:#0f172a; border:1px solid #334155; border-radius:14px; padding:15px; }
+  .step-tag { display:inline-block; font-size:11px; font-weight:900; color:#38bdf8; background:rgba(56,189,248,.14); padding:3px 9px; border-radius:8px; margin-bottom:8px; }
+  .step h3 { margin:0 0 6px; font-size:14px; color:#fff; }
+  .step p { margin:0; font-size:12px; color:#94a3b8; line-height:1.5; }
+  .box { background:#0f172a; border:1px solid #334155; border-radius:14px; padding:16px; margin-top:14px; }
   pre { white-space:pre-wrap; font-family:inherit; margin:8px 0 0; color:#cbd5e1; font-size:13px; line-height:1.55; }
-  .meta { display:flex; gap:18px; flex-wrap:wrap; font-size:12px; color:#94a3b8; }
-  .btn { display:inline-block; margin-top:16px; padding:11px 18px; border-radius:10px; background:#059669; color:#fff; text-decoration:none; font-weight:800; font-size:13px; }
+  .meta { display:flex; gap:18px; flex-wrap:wrap; font-size:12px; color:#94a3b8; margin-top:10px; }
+  .mini-links { display:flex; gap:10px; flex-wrap:wrap; margin-top:16px; }
+  .mini { display:inline-block; padding:9px 14px; border-radius:10px; background:#1e293b; border:1px solid #475569; color:#cbd5e1; text-decoration:none; font-weight:700; font-size:12.5px; }
+  .mini:hover { background:#334155; color:#fff; }
   code { color:#38bdf8; font-size:11.5px; word-break:break-all; }
 </style>
 </head>
 <body>
+<div class="wrap">
   <div class="card">
-    <span class="badge">FARMALİZ CANLI OTA KÖPRÜSÜ · v11.1.0</span>
-    <h1>💊 Farmaliz (BetaPrim) — Botanik EOS</h1>
-    <p class="sub">Tüm bağlı eczane bilgisayarları güncellemeleri bu portal üzerinden SHA-256 doğrulamasıyla otomatik alır.</p>
-    <div class="meta">
-      <div><b>Yayın:</b> 2026-12-24 13:25:07</div>
-      <div><b>Paket Boyutu:</b> 1792.5 KB</div>
-      <div><b>Kanal:</b> Stable (depomxxx/farmaliz-updates)</div>
+    <div class="top">
+      <span id="liveVerBadge" class="badge">💊 FARMALİZ BOTANİK EOS · v11.1.1 CANLI</span>
+      <span style="font-size:12px;color:#94a3b8;">Ekstra Python / Anaconda Gerekmez · %100 Salt-Okunur Botanik</span>
     </div>
+
+    <h1>Farmaliz (BetaPrim) — Tek Tıkla Kurulum &amp; Güncelleme</h1>
+    <p class="sub">
+      Botanik EOS kullanan eczaneler için <strong>sıfır yabancı verili</strong>, kendi tablolarınızı (Canlı veya Yedek) otomatik tanıyan,
+      <strong>kurulum sırasında eczanenin kendi lisansını otomatik oluşturan</strong> ve gelecek güncellemeleri buluttan tek tıkla alan tam kurulum paketi.
+    </p>
+
+    <div class="dl-grid">
+      <a class="dl-btn dl-primary" href="./Farmaliz_Kurulum_Baslat.bat" download>
+        <div class="dl-title">🚀 Tek Tıkla Online Tam Kurulum İndir</div>
+        <div class="dl-sub"><code>Farmaliz_Kurulum_Baslat.bat</code> — Çift tıklayın; tam paketi otomatik indirir, açar, Botanik bağlantısını bulur ve eczanenizin lisansını oluşturur.</div>
+      </a>
+      <a class="dl-btn dl-zip" href="https://github.com/depomxxx/farmaliz-updates/releases/latest/download/Farmaliz_Tam_Kurulum.zip">
+        <div class="dl-title">📦 Tam Kurulum Paketi (.ZIP — Direkt İndir) (~122.4 MB)</div>
+        <div class="dl-sub"><code>Farmaliz_Tam_Kurulum.zip</code> — USB ile taşıma veya doğrudan indirip klasöre çıkararak <code>1_FARMALIZ_KURULUM_SIHIRBAZI.bat</code> ile kurulum için.</div>
+      </a>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <span class="step-tag">ADIM 1 · İNDİR &amp; ÇALIŞTIR</span>
+        <h3>Kurulum Sihirbazını Açın</h3>
+        <p>Yukarıdan <strong>Tek Tıkla Online Kurulum</strong> veya <strong>Tam Kurulum (.ZIP)</strong> paketini indirip başlatın. Gömülü Python 3.13 paketin içindedir.</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">ADIM 2 · BOTANİK &amp; OTOMATİK LİSANS</span>
+        <h3>Tablolar &amp; Lisans Otomatik Hazır</h3>
+        <p><strong>"Botanik Sunucusunu Otomatik Bul"</strong> eczanenizin adı, GLN'si ve tablolarını tanır (veya <code>.bak/.bak.gz</code> yedeği seçilir) ve <strong>eczanenizin imzalı 30 Günlük Tam ENTERPRISE lisansını</strong> anında oluşturur.</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">ADIM 3 · CANLI GÜNCELLEME</span>
+        <h3>Masaüstünden Tek Tıkla Kullanın</h3>
+        <p><code>C:\Farmaliz</code> dizinine kurulur, masaüstüne <strong>Farmaliz</strong> ve <strong>Botanik Yedek Yükle</strong> kısayolları eklenir; tüm yeni sürümler otomatik bildirilir.</p>
+      </div>
+    </div>
+
     <div class="box">
-      <div style="font-size:12px;font-weight:800;color:#38bdf8;">YENİLİKLER (v11.1.0)</div>
-      <pre>- Botanik EOS çoklu eczane tam kurulum paketi ve 3 adımlı kurulum sihirbazı
-- Canlı Botanik EOS ve Yerel Yedek (.bak/.bak.gz/.zip) tam desteği (sıfır sabit eczane/yabancı veri)
-- FarmaRadar mimarisiyle birebir GitHub Bulut Otomatik Güncelleme Köprüsü (SHA-256 doğrulama + otomatik rollback)</pre>
+      <div style="font-size:12px;font-weight:800;color:#38bdf8;">✨ SON SÜRÜM NOTLARI (<span id="liveVerText">v11.1.1</span>)</div>
+      <pre id="liveChangelog">- Direkt indirme Tam Kurulum Paketi (Farmaliz_Tam_Kurulum.zip) ve tek tıkla online kurucu (Farmaliz_Kurulum_Baslat.bat) eklendi
+- Kurulum sırasında eczanenin Botanik kimliği okunarak imzalı 30 Günlük Tam ENTERPRISE FRMLZ. lisansı otomatik oluşturulur
+- Merkezi imzalı Bulut Lisans Kayıt Defteri (licenses_cloud.json) ve otomatik lisans eşitleme köprüsü eklendi</pre>
+      <div class="meta">
+        <div><b>Yayın Tarihi:</b> <span id="liveDate">2026-12-24 13:32:10</span></div>
+        <div><b>OTA Güncelleme Boyutu:</b> <span id="liveSize">1794.7 KB</span></div>
+        <div><b>SHA-256:</b> <code id="liveSha">611646e61be79653aa91e6fbb6e5...</code></div>
+      </div>
     </div>
-    <div class="box">
-      <div style="font-size:11px;color:#94a3b8;">SHA-256 Bütünlük İmzası</div>
-      <code>5efe28624f66859ae881c0d460f7a849ed90bd88d62375cf50bd68be002414c2</code>
+
+    <div class="mini-links">
+      <a id="liveDlBtn" class="mini" href="https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.1.zip">⬇️ Sadece OTA Güncelleme Paketi (.zip)</a>
+      <a class="mini" href="./version.json" target="_blank">📄 version.json</a>
+      <a class="mini" href="https://github.com/depomxxx/farmaliz-updates/releases/latest" target="_blank">🏷️ GitHub Releases</a>
     </div>
-    <a class="btn" href="https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.0.zip">⬇️ Güncelleme Paketi (.zip)</a>
-    <a class="btn" style="background:#334155;margin-left:8px;" href="./version.json">📄 version.json</a>
   </div>
+</div>
+<script>
+  fetch('./version.json?t=' + Date.now()).then(r => r.json()).then(d => {
+    if (d && d.version) {
+      document.getElementById('liveVerBadge').innerText = '💊 FARMALİZ BOTANİK EOS · v' + d.version + ' CANLI';
+      document.getElementById('liveVerText').innerText = 'v' + d.version;
+      document.getElementById('liveDate').innerText = d.release_date || '';
+      document.getElementById('liveSize').innerText = (d.size_kb || '') + ' KB';
+      document.getElementById('liveChangelog').innerText = d.changelog || '';
+      if (d.sha256) document.getElementById('liveSha').innerText = d.sha256.slice(0, 28) + '...';
+      if (d.download_url) document.getElementById('liveDlBtn').href = d.download_url;
+    }
+  }).catch(() => {});
+</script>
 </body>
 </html>
