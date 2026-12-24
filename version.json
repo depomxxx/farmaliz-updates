@@ -1,16 +1,16 @@
 {
-  "version": "11.1.1",
+  "version": "11.1.2",
   "app_name": "Farmaliz",
   "channel": "stable",
-  "release_date": "2026-12-24 13:32:10",
+  "release_date": "2026-12-24 13:58:53",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.1.zip",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.2.zip",
   "full_installer_url": "https://github.com/depomxxx/farmaliz-updates/releases/latest/download/Farmaliz_Tam_Kurulum.zip",
   "web_installer_url": "https://depomxxx.github.io/farmaliz-updates/Farmaliz_Kurulum_Baslat.bat",
-  "sha256": "611646e61be79653aa91e6fbb6e589839804fc1ca962b6807dc0d9e54812f676",
-  "package_sha256": "611646e61be79653aa91e6fbb6e589839804fc1ca962b6807dc0d9e54812f676",
+  "sha256": "6d442d3a099a82ee47d6e10d9108b614acac21ee508f0c7fbf0c7c566a81a2e1",
+  "package_sha256": "6d442d3a099a82ee47d6e10d9108b614acac21ee508f0c7fbf0c7c566a81a2e1",
   "size_kb": 1794.7,
   "full_installer_mb": 122.4,
   "file_count": 182,
-  "changelog": "- Direkt indirme Tam Kurulum Paketi (Farmaliz_Tam_Kurulum.zip) ve tek tıkla online kurucu (Farmaliz_Kurulum_Baslat.bat) eklendi\n- Kurulum sırasında eczanenin Botanik kimliği okunarak imzalı 30 Günlük Tam ENTERPRISE FRMLZ. lisansı otomatik oluşturulur\n- Merkezi imzalı Bulut Lisans Kayıt Defteri (licenses_cloud.json) ve otomatik lisans eşitleme köprüsü eklendi"
+  "changelog": "• Yeni 4 Adımlı Profesyonel Kurulum Sihirbazı (Sol adım menüsü, canlı Python/ODBC/Disk doğrulama, Canlı Botanik & Yedek modu kartları, canlı 4 tablo sayacı, otomatik imzalı 30 Günlük Tam ENTERPRISE lisans, 6 aşamalı görsel kurulum ilerleme ekranı).\n• Windows başlangıç düzeltmesi: Tüm .bat başlatıcılar tam Windows CRLF formatına alındı, indirme güvenlik kilidi (Zone.Identifier) yalnızca gerekli yürütülebilir dosyalarda (<0.3 sn) çözülüyor ve kurulum 1 saniyeden kısa sürede doğrudan açılıyor.\n• Hızlandırılmış Online Kurucu (Farmaliz_Kurulum_Baslat.bat): curl.exe ile hızlı indirme ve hızlı ZIP çıkarma."
 }
