@@ -1,0 +1,13 @@
+{
+  "version": "11.1.0",
+  "app_name": "Farmaliz",
+  "channel": "stable",
+  "release_date": "2026-12-24 13:25:07",
+  "mandatory": false,
+  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.0.zip",
+  "sha256": "5efe28624f66859ae881c0d460f7a849ed90bd88d62375cf50bd68be002414c2",
+  "package_sha256": "5efe28624f66859ae881c0d460f7a849ed90bd88d62375cf50bd68be002414c2",
+  "size_kb": 1792.5,
+  "file_count": 182,
+  "changelog": "- Botanik EOS çoklu eczane tam kurulum paketi ve 3 adımlı kurulum sihirbazı\n- Canlı Botanik EOS ve Yerel Yedek (.bak/.bak.gz/.zip) tam desteği (sıfır sabit eczane/yabancı veri)\n- FarmaRadar mimarisiyle birebir GitHub Bulut Otomatik Güncelleme Köprüsü (SHA-256 doğrulama + otomatik rollback)"
+}
