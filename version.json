@@ -1,16 +1,16 @@
 {
-  "version": "11.1.7",
+  "version": "11.1.8",
   "app_name": "Farmaliz",
   "channel": "stable",
-  "release_date": "2026-12-28 16:22:00",
+  "release_date": "2026-12-28 17:12:01",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.7.zip",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.8.zip",
   "full_installer_url": "https://github.com/depomxxx/farmaliz-updates/releases/latest/download/Farmaliz_Tam_Kurulum.zip",
   "web_installer_url": "https://depomxxx.github.io/farmaliz-updates/Farmaliz_Kurulum_Baslat.bat",
-  "sha256": "9ce023a4b6b0113c2d92319a907907586e925bcdc18876cd082c0afab0f08af6",
-  "package_sha256": "9ce023a4b6b0113c2d92319a907907586e925bcdc18876cd082c0afab0f08af6",
-  "size_kb": 1813.4,
+  "sha256": "1615506d59633502b10a9a345dcbe798d381bb8544d59071e3ecd401263cb9f2",
+  "package_sha256": "1615506d59633502b10a9a345dcbe798d381bb8544d59071e3ecd401263cb9f2",
+  "size_kb": 1824.5,
   "full_installer_mb": 122.4,
-  "file_count": 182,
-  "changelog": "Akıllı 3'lü Kasa & POS Mutabakatı, Fişli/Fişsiz Nakit Ayrımı ve POS Slip Dedektifi (v11.1.7):\n• Botanik EOS günlük kasa tarih tutarlılığı düzeltildi: Reçete/elden tahsilatları artık ödeme gününe (RxIslemTarihi) göre alınır — Botanik Kasa ile 0,00 TL birebir eşleşme.\n• Birleşik 3'lü Gün Sonu Mutabakatı (Botanik × Fiziksel Çekmece × POS/ÖKC Z-Raporu): Nakit geçilip manuel POS'tan çekilen satışlar artık sahte 'Kasa Açığı' vermez; manuel POS kayması ve gerçek kasa açığı/fazlası net olarak ayrıştırılır.\n• ÖKC Nakit Fiş Z alanı eklendi: Girildiğinde günlük çekmece nakdi 'ÖKC Fişli Nakit' ve 'Fişsiz (Faturasız) Nakit' olarak ayrılır, ÖKC Fiş Oranı % hesaplanır ve kapanış arşivine + yazdırılabilir Z-Raporuna işlenir.\n• Yeni 'POS Slip & Fiş Dedektifi' eklendi: POS slip tutarlarını gün içi Botanik NAKİT fişleriyle tek tıkla eşleştirir, Botanik'e hiç girilmemiş slipleri uyarır ve POS fazlasını veren 1–3'lü fiş kombinasyonlarını otomatik bulur.\n• Kasiyer tablosuna 'POS %' sütunu eklenerek hangi personelin yoğun manuel POS kullandığı anında görünür hale getirildi."
+  "file_count": 183,
+  "changelog": "Canlı POS Cihazı (VUK 507 EczacıPOS / E-Arşiv) Okuma & Otomatik Botanik Çapraz Mutabakatı (v11.1.8):\n• Yeni Canlı POS Okuyucu (pos_okc_live_service): Mevcut EczacıKart / Kolaysoft E-Arşiv bağlantısıyla POS cihazından kesilen tüm fişleri (Ziraat Bankası, İş Bankası vb. banka kırılımı + ÖKC Nakit Fiş + Terminal No) saniyeler içinde canlı çeker; henüz işleniyor aşamasındaki son dakika POS çekimlerini bile otomatik yakalar.\n• Yeni '📡 Canlı POS' Sekmesi: Her POS fişini gün içi Botanik EOS hareketleriyle 4 kademede otomatik eşleştirir — ✅ Botanik POS (tekli ve birleşik çoklu reçete), 🔄 Nakit→POS Manuel (birebir, 2 fiş birleşik veya yuvarlamalı), 🧾 ÖKC Nakit Fiş ve 🚨 Botanik'te Yok! (POS'tan çekilip Botanik'e hiç girilmemiş satış alarmı).\n• Tek Tık '⚡ Kapanışa Aktar' & '📡 POS'tan Çek': Canlı POS Kart Z ve ÖKC Nakit Fiş toplamlarını doğrudan Sayım & Kapanış ekranına aktarır; Botanik'te kaydı olmayan POS satışlarını ve E-Arşiv dışı (matrahsız bilgi fişi / 2. POS) farklarını net olarak raporlar."
 }
