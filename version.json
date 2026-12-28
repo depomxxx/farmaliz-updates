@@ -1,16 +1,16 @@
 {
-  "version": "11.1.3",
+  "version": "11.1.4",
   "app_name": "Farmaliz",
   "channel": "stable",
-  "release_date": "2026-12-28 11:21:56",
+  "release_date": "2026-12-28 12:04:48",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.3.zip",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.4.zip",
   "full_installer_url": "https://github.com/depomxxx/farmaliz-updates/releases/latest/download/Farmaliz_Tam_Kurulum.zip",
   "web_installer_url": "https://depomxxx.github.io/farmaliz-updates/Farmaliz_Kurulum_Baslat.bat",
-  "sha256": "05a3f3bde37ec04c209fc134ff65b5bb1942da5cd6765e08ac724080589662a2",
-  "package_sha256": "05a3f3bde37ec04c209fc134ff65b5bb1942da5cd6765e08ac724080589662a2",
-  "size_kb": 1796.4,
+  "sha256": "92b8fdbd275bd414149614b9569adc313fab50efb96fbbf7083fe3b17ea60e60",
+  "package_sha256": "92b8fdbd275bd414149614b9569adc313fab50efb96fbbf7083fe3b17ea60e60",
+  "size_kb": 1797.3,
   "full_installer_mb": 122.4,
   "file_count": 182,
-  "changelog": "• Gerçek Botanik Kullanıcı / Personel Çözümlemesi (dbo.Logger): Kendi şifresi ve kullanıcı adıyla reçete, elden satış, POS, emanet ve iptal işlemi yapan personeller artık eczane adı yerine gerçek ad-soyadlarıyla (Personel Anlık, Reçete Analizi, Nakit Satış, Kasa, POS ve Mobil API dahil) tam ayrışır.\n• %100 Kuruşuna Kadar Botanik & Medula Mutabakatı (0,00 TL fark):\n  - Elden satışlardaki fatura altı dip iskontoları (EldenHesap.RHIskontoToplam) tüm ürün/personel/kokpit raporlarına orantılı yansıtıldı.\n  - Elden iade fişlerindeki çift eksi işareti (iadenin pozitif satış gibi toplanması) düzeltildi.\n  - Nakit/özel reçetelerde ReceteIlaclari.RIFiyatFarki kaynaklı hayalet fiyat farkı şişmesi giderildi.\n  - SGK Eczacı İskontosu (%0,75–%2,50) olan tüm eczanelerde RHEczaciIsk net ciro, KDV ve kârlılıktan doğru düşüldü; eksik UrunMaliyetSatiri satırlarında %100 sahte kâr yerine güvenli maliyet yedeği eklendi.\n  - Tüm ekranlar (Kokpit, Personel, Reçete, Nakit, Medula) tek standart tarih (RxIslemTarihi) ile hizalandı ve eski önbellek kayıtlarının otomatik yenilenmesi sağlandı."
+  "changelog": "BetaPrim Prim & Bordro Merkezi baştan sona sadeleştirildi:\n• Tüm 5 Prim sekmesi (Bordro & Prim, Ürün & Personel, Dermo Uzmanlık, Marka Kampanya, Geçmiş & Trend) tek tip ferah beyaz yönetici komut çubuğuyla birleştirildi.\n• Bordro & Prim açılışında personel prim tablosu kaydırmadan ilk ekranda görünür hale getirildi; 19 sistem seçici, karma katman ve formül rehberi 'Prim Modeli & Maaş' sekmesine taşındı.\n• 5 dışa aktarım/senkron butonu 'İşlemler' menüsünde toplandı, AI Prim Koçu tek satırlık katlanabilir şerit yapıldı.\n• Kesilen tüm alanlar (Bütçe Tavanı %, Ekip filtresi, Dermo K1-K3 kademeleri, Marka tarih kutuları, Yıl seçici) ve canlı 'BOTANİK CANLI' rozeti düzeltildi."
 }
