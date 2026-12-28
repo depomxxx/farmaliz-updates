@@ -1,16 +1,16 @@
 {
-  "version": "11.1.5",
+  "version": "11.1.6",
   "app_name": "Farmaliz",
   "channel": "stable",
-  "release_date": "2026-12-28 12:24:04",
+  "release_date": "2026-12-28 15:51:03",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.5.zip",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.6.zip",
   "full_installer_url": "https://github.com/depomxxx/farmaliz-updates/releases/latest/download/Farmaliz_Tam_Kurulum.zip",
   "web_installer_url": "https://depomxxx.github.io/farmaliz-updates/Farmaliz_Kurulum_Baslat.bat",
-  "sha256": "ba5dcccd234223a633d9059543c373750e6117625b86cee5c678a26bf92bbec4",
-  "package_sha256": "ba5dcccd234223a633d9059543c373750e6117625b86cee5c678a26bf92bbec4",
-  "size_kb": 1807.3,
+  "sha256": "ef1ea805fcff52c92ef4dc85ae5b1b04f777c34f91d63bc662a43e51438c56ed",
+  "package_sha256": "ef1ea805fcff52c92ef4dc85ae5b1b04f777c34f91d63bc662a43e51438c56ed",
+  "size_kb": 1807.4,
   "full_installer_mb": 122.4,
   "file_count": 182,
-  "changelog": "D'Hondt Geçmiş Tahmin & İş Günü Bazlı Salt Büyüme Hedef Öneri Motoru eklendi:\n• Son 3 ayın cirosu ile 1 yıl önceki aynı 3 ayın cirosunu Türkiye eczane iş günü takvimine göre (Pzt–Cmt, resmi & dini bayramlar ve arefeler otomatik düşülerek veya fiili satış gününe göre) kıyaslayarak İlaç ve BD+Dermo için ayrı ayrı SALT BÜYÜME oranını hesaplar.\n• Geçen yılın aynı hedef ayını salt büyüme ve hedef ayın iş günü sayısına uyarlayarak baz tahmini çıkarır; üzerine düzenlenebilir K1/K2/K3 yüzde hedeflemeleriyle anlık önerilen D'Hondt kademelerini ve tahmini prim havuzunu üretir.\n• Tek tıkla 'Önerilen Hedefleri D'Hondt'a Uygula' butonuyla tüm kademeleri kaydedip bordroyu yeniden hesaplar; 7 aylık şeffaf iş günü/ciro döküm tablosu ve gelecek yıl (2027+) dönem planlama desteği eklendi."
+  "changelog": "Botanik EOS Emanet Radarı, Dashboard ve Cari Geçmiş birebir (0,00 TL farkla) düzeltildi:\n• İade alınan, iptal edilen veya elle kapatılan ancak EmanetIslemTipi=0 kalan (EmanetSonucTarihi dolu) emanetlerin açık görünme hatası giderildi.\n• Karekod durumu artık Emanet (KKDurum=7) olmayan (rafa dönmüş, reçetelenmiş, elden satılmış veya depoya iade edilmiş) kutular açık emanet listesinden kesin olarak elendi.\n• Aynı hastaya aynı gün verilen aynı ilacın çoklu karekod kutuları Kalem Bazlı görünümde ve Hasta Özetinde temizce birleştirildi; toplam kutu sayısı KPI'da gösterildi ve canlı önbellek süresi 45 sn'ye düşürülerek önbellek şeması yenilendi."
 }
