@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Farmaliz (BetaPrim) Botanik EOS — Direkt Kurulum &amp; Canlı Güncelleme Portalı (v11.1.4)</title>
+<title>Farmaliz (BetaPrim) Botanik EOS — Direkt Kurulum &amp; Canlı Güncelleme Portalı (v11.1.5)</title>
 <style>
   * { box-sizing: border-box; }
   body { margin:0; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; background:radial-gradient(circle at 20% 10%, #1e293b 0%, #0f172a 55%, #020617 100%); color:#f8fafc; min-height:100vh; padding:28px 16px; }
@@ -38,7 +38,7 @@
 <div class="wrap">
   <div class="card">
     <div class="top">
-      <span id="liveVerBadge" class="badge">💊 FARMALİZ BOTANİK EOS · v11.1.4 CANLI</span>
+      <span id="liveVerBadge" class="badge">💊 FARMALİZ BOTANİK EOS · v11.1.5 CANLI</span>
       <span style="font-size:12px;color:#94a3b8;">Ekstra Python / Anaconda Gerekmez · %100 Salt-Okunur Botanik</span>
     </div>
 
@@ -78,21 +78,20 @@
     </div>
 
     <div class="box">
-      <div style="font-size:12px;font-weight:800;color:#38bdf8;">✨ SON SÜRÜM NOTLARI (<span id="liveVerText">v11.1.4</span>)</div>
-      <pre id="liveChangelog">BetaPrim Prim &amp; Bordro Merkezi baştan sona sadeleştirildi:
-• Tüm 5 Prim sekmesi (Bordro &amp; Prim, Ürün &amp; Personel, Dermo Uzmanlık, Marka Kampanya, Geçmiş &amp; Trend) tek tip ferah beyaz yönetici komut çubuğuyla birleştirildi.
-• Bordro &amp; Prim açılışında personel prim tablosu kaydırmadan ilk ekranda görünür hale getirildi; 19 sistem seçici, karma katman ve formül rehberi 'Prim Modeli &amp; Maaş' sekmesine taşındı.
-• 5 dışa aktarım/senkron butonu 'İşlemler' menüsünde toplandı, AI Prim Koçu tek satırlık katlanabilir şerit yapıldı.
-• Kesilen tüm alanlar (Bütçe Tavanı %, Ekip filtresi, Dermo K1-K3 kademeleri, Marka tarih kutuları, Yıl seçici) ve canlı 'BOTANİK CANLI' rozeti düzeltildi.</pre>
+      <div style="font-size:12px;font-weight:800;color:#38bdf8;">✨ SON SÜRÜM NOTLARI (<span id="liveVerText">v11.1.5</span>)</div>
+      <pre id="liveChangelog">D'Hondt Geçmiş Tahmin &amp; İş Günü Bazlı Salt Büyüme Hedef Öneri Motoru eklendi:
+• Son 3 ayın cirosu ile 1 yıl önceki aynı 3 ayın cirosunu Türkiye eczane iş günü takvimine göre (Pzt–Cmt, resmi &amp; dini bayramlar ve arefeler otomatik düşülerek veya fiili satış gününe göre) kıyaslayarak İlaç ve BD+Dermo için ayrı ayrı SALT BÜYÜME oranını hesaplar.
+• Geçen yılın aynı hedef ayını salt büyüme ve hedef ayın iş günü sayısına uyarlayarak baz tahmini çıkarır; üzerine düzenlenebilir K1/K2/K3 yüzde hedeflemeleriyle anlık önerilen D'Hondt kademelerini ve tahmini prim havuzunu üretir.
+• Tek tıkla 'Önerilen Hedefleri D'Hondt'a Uygula' butonuyla tüm kademeleri kaydedip bordroyu yeniden hesaplar; 7 aylık şeffaf iş günü/ciro döküm tablosu ve gelecek yıl (2027+) dönem planlama desteği eklendi.</pre>
       <div class="meta">
-        <div><b>Yayın Tarihi:</b> <span id="liveDate">2026-12-28 12:04:48</span></div>
-        <div><b>OTA Güncelleme Boyutu:</b> <span id="liveSize">1797.3 KB</span></div>
-        <div><b>SHA-256:</b> <code id="liveSha">92b8fdbd275bd414149614b9569a...</code></div>
+        <div><b>Yayın Tarihi:</b> <span id="liveDate">2026-12-28 12:24:04</span></div>
+        <div><b>OTA Güncelleme Boyutu:</b> <span id="liveSize">1807.3 KB</span></div>
+        <div><b>SHA-256:</b> <code id="liveSha">ba5dcccd234223a633d9059543c3...</code></div>
       </div>
     </div>
 
     <div class="mini-links">
-      <a id="liveDlBtn" class="mini" href="https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.4.zip">⬇️ Sadece OTA Güncelleme Paketi (.zip)</a>
+      <a id="liveDlBtn" class="mini" href="https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.5.zip">⬇️ Sadece OTA Güncelleme Paketi (.zip)</a>
       <a class="mini" href="./version.json" target="_blank">📄 version.json</a>
       <a class="mini" href="https://github.com/depomxxx/farmaliz-updates/releases/latest" target="_blank">🏷️ GitHub Releases</a>
     </div>
@@ -101,6 +100,7 @@
 <script>
   fetch('./version.json?t=' + Date.now()).then(r => r.json()).then(d => {
     if (d && d.version) {
+      document.title = 'Farmaliz (BetaPrim) Botanik EOS — Direkt Kurulum & Canlı Güncelleme Portalı (v' + d.version + ')';
       document.getElementById('liveVerBadge').innerText = '💊 FARMALİZ BOTANİK EOS · v' + d.version + ' CANLI';
       document.getElementById('liveVerText').innerText = 'v' + d.version;
       document.getElementById('liveDate').innerText = d.release_date || '';
