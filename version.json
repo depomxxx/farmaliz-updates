@@ -1,16 +1,16 @@
 {
-  "version": "11.1.4",
+  "version": "11.1.5",
   "app_name": "Farmaliz",
   "channel": "stable",
-  "release_date": "2026-12-28 12:04:48",
+  "release_date": "2026-12-28 12:24:04",
   "mandatory": false,
-  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.4.zip",
+  "download_url": "https://raw.githubusercontent.com/depomxxx/farmaliz-updates/main/farmaliz_update_v11.1.5.zip",
   "full_installer_url": "https://github.com/depomxxx/farmaliz-updates/releases/latest/download/Farmaliz_Tam_Kurulum.zip",
   "web_installer_url": "https://depomxxx.github.io/farmaliz-updates/Farmaliz_Kurulum_Baslat.bat",
-  "sha256": "92b8fdbd275bd414149614b9569adc313fab50efb96fbbf7083fe3b17ea60e60",
-  "package_sha256": "92b8fdbd275bd414149614b9569adc313fab50efb96fbbf7083fe3b17ea60e60",
-  "size_kb": 1797.3,
+  "sha256": "ba5dcccd234223a633d9059543c373750e6117625b86cee5c678a26bf92bbec4",
+  "package_sha256": "ba5dcccd234223a633d9059543c373750e6117625b86cee5c678a26bf92bbec4",
+  "size_kb": 1807.3,
   "full_installer_mb": 122.4,
   "file_count": 182,
-  "changelog": "BetaPrim Prim & Bordro Merkezi baştan sona sadeleştirildi:\n• Tüm 5 Prim sekmesi (Bordro & Prim, Ürün & Personel, Dermo Uzmanlık, Marka Kampanya, Geçmiş & Trend) tek tip ferah beyaz yönetici komut çubuğuyla birleştirildi.\n• Bordro & Prim açılışında personel prim tablosu kaydırmadan ilk ekranda görünür hale getirildi; 19 sistem seçici, karma katman ve formül rehberi 'Prim Modeli & Maaş' sekmesine taşındı.\n• 5 dışa aktarım/senkron butonu 'İşlemler' menüsünde toplandı, AI Prim Koçu tek satırlık katlanabilir şerit yapıldı.\n• Kesilen tüm alanlar (Bütçe Tavanı %, Ekip filtresi, Dermo K1-K3 kademeleri, Marka tarih kutuları, Yıl seçici) ve canlı 'BOTANİK CANLI' rozeti düzeltildi."
+  "changelog": "D'Hondt Geçmiş Tahmin & İş Günü Bazlı Salt Büyüme Hedef Öneri Motoru eklendi:\n• Son 3 ayın cirosu ile 1 yıl önceki aynı 3 ayın cirosunu Türkiye eczane iş günü takvimine göre (Pzt–Cmt, resmi & dini bayramlar ve arefeler otomatik düşülerek veya fiili satış gününe göre) kıyaslayarak İlaç ve BD+Dermo için ayrı ayrı SALT BÜYÜME oranını hesaplar.\n• Geçen yılın aynı hedef ayını salt büyüme ve hedef ayın iş günü sayısına uyarlayarak baz tahmini çıkarır; üzerine düzenlenebilir K1/K2/K3 yüzde hedeflemeleriyle anlık önerilen D'Hondt kademelerini ve tahmini prim havuzunu üretir.\n• Tek tıkla 'Önerilen Hedefleri D'Hondt'a Uygula' butonuyla tüm kademeleri kaydedip bordroyu yeniden hesaplar; 7 aylık şeffaf iş günü/ciro döküm tablosu ve gelecek yıl (2027+) dönem planlama desteği eklendi."
 }
